@@ -1,0 +1,5 @@
+{
+  "name": "TEAM KRISHNAPURA",
+  "description": "A web application to visually manage and store your files, videos, and photos directly in your browser. All data is stored locally using your browser's storage.",
+  "requestFramePermissions": []
+}
